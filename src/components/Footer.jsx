@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles } from 'lucide-react';
+import logo from '../assets/logo.png';
 import './Footer.css';
 
 export default function Footer() {
@@ -24,33 +25,7 @@ export default function Footer() {
       <div className="container footer-container">
         <div className="footer-brand-col">
           <a href="#" className="footer-logo" onClick={(e) => handleScroll(e, 'hero')}>
-            <svg viewBox="0 0 100 70" width="30" height="21" className="logo-svg" xmlns="http://www.w3.org/2000/svg" style={{ marginRight: '4px' }}>
-              <defs>
-                <linearGradient id="footer-logo-sun-grad" x1="0%" y1="100%" x2="0%" y2="0%">
-                  <stop offset="0%" stopColor="#FF3E00" />
-                  <stop offset="50%" stopColor="#FF7300" />
-                  <stop offset="100%" stopColor="#FFAE00" />
-                </linearGradient>
-              </defs>
-              <path 
-                d="M 18 52 
-                   C 12 50, 4 44, 10 39
-                   C 14 42, 16 43, 17 41
-                   C 11 31, 14 20, 23 26
-                   C 21 16, 29 7, 36 15
-                   C 33 21, 35 25, 39 23
-                   C 37 12, 47 3, 52 10
-                   C 49 18, 52 22, 56 20
-                   C 56 9, 65 6, 68 12
-                   C 65 19, 67 23, 71 21
-                   C 72 13, 80 16, 81 22
-                   C 77 26, 78 30, 83 28
-                   C 82 36, 90 39, 88 47
-                   C 82 45, 80 49, 74 52 Z" 
-                fill="url(#footer-logo-sun-grad)" 
-              />
-              <path d="M 22 51 A 18 18 0 0 1 70 51 Z" fill="url(#footer-logo-sun-grad)" />
-            </svg>
+            <img src={logo} alt="Orizon Logo" className="logo-svg" width="39" height="21" style={{ marginRight: '4px', objectFit: 'contain' }} />
             <span className="logo-text-orizon">ORIZON</span>
             <span className="logo-text-media">MEDIA</span>
           </a>
