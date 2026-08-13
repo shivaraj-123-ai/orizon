@@ -1,0 +1,185 @@
+.comparison-section {
+  position: relative;
+  background-color: var(--bg-secondary);
+  overflow: hidden;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.comparison-glow {
+  width: 600px;
+  height: 600px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, var(--accent-blue-glow) 0%, rgba(3, 3, 3, 0) 70%);
+}
+
+.comparison-table-wrapper {
+  overflow-x: auto;
+  border-radius: 20px;
+  background: rgba(10, 10, 15, 0.5);
+  margin-top: 2rem;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: var(--font-body);
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.95rem;
+}
+
+.comparison-table th {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: 0.05em;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.comparison-table .feature-column {
+  text-align: left;
+  font-weight: 800;
+  color: var(--text-primary);
+  width: 30%;
+}
+
+.comparison-table .feature-name {
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Highlighting Standard column */
+.popular-column-header {
+  color: var(--accent-purple) !important;
+  background: rgba(255, 81, 47, 0.03) !important;
+}
+
+.popular-column-cell {
+  background: rgba(255, 81, 47, 0.02);
+  border-left: 1px solid rgba(255, 81, 47, 0.1);
+  border-right: 1px solid rgba(255, 81, 47, 0.1);
+}
+
+/* Row Hover Highlights */
+.comparison-table tbody tr {
+  transition: var(--transition-fast);
+}
+
+.comparison-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Cell Elements Styling */
+.cell-check {
+  color: var(--accent-cyan);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 189, 46, 0.1);
+}
+
+.cell-minus {
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell-text {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Mobile Tabs Setup */
+.comparison-mobile-tabs {
+  display: none;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.tab-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: var(--transition-fast);
+}
+
+.tab-btn.active-basic {
+  background: rgba(240, 152, 25, 0.2);
+  color: var(--text-primary);
+  box-shadow: 0 4px 12px rgba(240, 152, 25, 0.1);
+}
+
+.tab-btn.active-standard {
+  background: rgba(255, 81, 47, 0.2);
+  color: var(--text-primary);
+  box-shadow: 0 4px 12px rgba(255, 81, 47, 0.1);
+}
+
+.tab-btn.active-premium {
+  background: rgba(255, 189, 46, 0.2);
+  color: var(--text-primary);
+  box-shadow: 0 4px 12px rgba(255, 189, 46, 0.1);
+}
+
+.mobile-feature-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mobile-comparison-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background: rgba(255, 255, 255, 0.01);
+  border-radius: 12px;
+}
+
+.mobile-feature-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.mobile-feature-value {
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .comparison-table-wrapper {
+    display: none;
+  }
+  .comparison-mobile-tabs {
+    display: flex;
+  }
+}
