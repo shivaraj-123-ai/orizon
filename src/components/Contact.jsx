@@ -146,13 +146,13 @@ export default function Contact({ initialBudget, onResetBudget }) {
               </div>
             </a>
 
-            <a href="tel:YOUR_PHONE" className="contact-detail-item glass-panel">
+            <a href="tel:+918147311168" className="contact-detail-item glass-panel">
               <div className="detail-icon">
                 <Phone size={18} />
               </div>
               <div className="detail-text">
                 <span className="detail-label">Call Support</span>
-                <span className="detail-val">YOUR_PHONE</span>
+                <span className="detail-val">+91 81473 11168</span>
               </div>
             </a>
           </div>
